@@ -1,12 +1,10 @@
 # JavaScript Algorithms
 
-A collection of 257 commented JavaScript files covering algorithm problems and strategy notes, written as practice and shared for anyone who finds a worked explanation useful. Many files include the problem statement, assumptions, strategy and time/space complexity next to the code.
+A collection of 250+ algorithms written in JavaScript with explanatory comments. Shared for others to learn from. Most files include the problem statement, assumptions, strategy, and time/space complexity next to the code.
 
-For tested, reusable data structures, see the companion library [data-structures-javascript](https://github.com/ganorberg/data-structures-javascript).
+For tested, reusable data structures that you can import via an npm package, see the companion library [data-structures-javascript](https://github.com/ganorberg/data-structures-javascript).
 
-> **When this was written:** I solved these problems between **August 2016 and March 2020**. In December 2026 I combined two older repos into this one and renamed some files, so newer commit dates reflect that reorganization, not new solutions. The original commits are preserved in the git history.
-
-This code is for practice, not production. There is no test suite.
+I solved these problems between August 2016 and March 2020.
 
 ## Contents
 
@@ -23,9 +21,9 @@ This code is for practice, not production. There is no test suite.
 | [Project Euler](#project-euler) | 50 | Mar 2020 |
 | [Coderbyte](#coderbyte) | 80 | Aug 2016 |
 
-Dates are the month each solution was first committed. Some were revised later. Files marked *notes only* (12) describe a strategy but have no code.
+Files marked *notes only* (12) describe a strategy but have no code. I decided these were too similar to others to spend time writing code.
 
-To run a file, use Node.js, for example `node searching-and-sorting/merge-sort.js`. Some files print example output, while others only define a function.
+To run a file, use Node.js, for example `node searching-and-sorting/merge-sort.js`. Many files have informal tests you can run by uncommenting that code.
 
 ## Arrays and strings
 
