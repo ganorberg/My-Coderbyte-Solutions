@@ -1,6 +1,6 @@
 # JavaScript Algorithms
 
-A collection of 250+ algorithms written in JavaScript with explanatory comments. Shared for others to learn from. Most files include the problem statement, assumptions, strategy, and time/space complexity next to the code.
+A collection of 250+ algorithms. Written in JavaScript with explanatory comments for others to learn from. Most files include the problem statement, assumptions, strategy, and time/space complexity next to the code.
 
 For tested, reusable data structures that you can import via an npm package, see the companion library [data-structures-javascript](https://github.com/ganorberg/data-structures-javascript).
 
