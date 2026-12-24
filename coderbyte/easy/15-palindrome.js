@@ -13,7 +13,7 @@ function Palindrome(str) {
   return noSpaces === reversed;
 }
 
-WITH CHAINING:
+// WITH CHAINING:
 
 function Palindrome(str) {
   return str.split(' ').join('').split('').reverse().join('') === str.split(' ').join('');
