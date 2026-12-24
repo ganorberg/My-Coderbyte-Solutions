@@ -1,8 +1,12 @@
 # JavaScript Algorithms
 
-A collection of 250+ algorithms. Written in JavaScript with explanatory comments for others to learn from. Most files include the problem statement, assumptions, strategy, and time/space complexity next to the code.
+A collection of 250+ algorithms. Written in JavaScript with comments for others to learn from. 
 
-For tested, reusable data structures that you can import via an npm package, see the companion library [data-structures-javascript](https://github.com/ganorberg/data-structures-javascript).
+The problems come from Project Euler, *Algorithms* by Robert Sedgewick and Kevin Wayne, *Cracking the Coding Interview* by Gayle Laakmann McDowell, Coderbyte, and LeetCode.
+
+Files generally include the problem statement, my assumptions, my strategy, my notes on time/space complexity, and my solution.
+
+For tested, reusable data structures that you can import via an npm package, see [data-structures-javascript](https://github.com/ganorberg/data-structures-javascript).
 
 I solved these problems between August 2016 and March 2020.
 
