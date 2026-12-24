@@ -10,6 +10,7 @@ I solved these problems between August 2016 and March 2020.
 
 | Section | Files | First written |
 | --- | ---: | --- |
+| [Project Euler](#project-euler) | 50 | Mar 2020 |
 | [Arrays and strings](#arrays-and-strings) | 27 | Jul 2017 – Mar 2020 |
 | [Bit manipulation](#bit-manipulation) | 9 | Aug 2017 – Jan 2018 |
 | [Dynamic programming and recursion](#dynamic-programming-and-recursion) | 27 | Sep 2017 – Feb 2018 |
@@ -18,12 +19,66 @@ I solved these problems between August 2016 and March 2020.
 | [Searching and sorting](#searching-and-sorting) | 17 | Jul 2017 – Jan 2018 |
 | [Stacks and queues](#stacks-and-queues) | 9 | Aug 2017 – Mar 2020 |
 | [Trees and graphs](#trees-and-graphs) | 15 | Dec 2017 – Mar 2020 |
-| [Project Euler](#project-euler) | 50 | Mar 2020 |
 | [Coderbyte](#coderbyte) | 79 | Aug 2016 |
 
 Files marked *notes only* (12) describe a strategy but have no code. I decided these were too similar to others to spend time writing code.
 
-To run a file, use Node.js, for example `node searching-and-sorting/merge-sort.js`. Many files have informal tests you can run by uncommenting that code.
+To run a file, use Node.js. For example, run `node searching-and-sorting/merge-sort.js` in your terminal. Many files have informal tests you can run by uncommenting that code.
+
+## Project Euler
+
+Solutions to [Project Euler](https://projecteuler.net/) problems 1–50, written in March 2020.
+
+1. [Multiples of 3 or 5](math/project-euler/1.multiples-of-3-or-5.js)
+2. [Even Fibonacci numbers](math/project-euler/2.even-fibonacci-numbers.js)
+3. [Largest prime factor](math/project-euler/3.largest-prime-factor.js)
+4. [Largest palindrome product](math/project-euler/4.largest-palindrome-product.js)
+5. [Smallest multiple](math/project-euler/5.smallest-multiple.js)
+6. [Sum square difference](math/project-euler/6.sum-square-difference.js)
+7. [10001st prime](math/project-euler/7.10001st-prime.js)
+8. [Largest product in a series](math/project-euler/8.largest-product-in-a-series.js)
+9. [Special Pythagorean triplet](math/project-euler/9.special-pythagorean-triplet.js)
+10. [Summation of primes](math/project-euler/10.summation-of-primes.js)
+11. [Largest product in a grid](math/project-euler/11.largest-product-in-a-grid.js)
+12. [Highly divisible triangular number](math/project-euler/12.highly-divisible-triangular-number.js)
+13. [Large sum](math/project-euler/13.large-sum.js)
+14. [Longest Collatz sequence](math/project-euler/14.longest-collatz-sequence.js)
+15. [Lattice paths](math/project-euler/15.lattice-paths.js)
+16. [Power digit sum](math/project-euler/16.power-digit-sum.js)
+17. [Number letter counts](math/project-euler/17.number-letter-counts.js)
+18. [Maximum path sum 1](math/project-euler/18.maximum-path-sum-1.js)
+19. [Counting Sundays](math/project-euler/19.counting-sundays.js)
+20. [Factorial digit sum](math/project-euler/20.factorial-digit-sum.js)
+21. [Amicable numbers](math/project-euler/21.amicable-numbers.js)
+22. [Names scores](math/project-euler/22.names-scores/index.js)
+23. [Non-abundant sums](math/project-euler/23.non-abundant-sums.js)
+24. [Lexicographic permutations](math/project-euler/24.lexicographic-permutations.js)
+25. [1000 digit Fibonacci number](math/project-euler/25.1000-digit-fibonacci-number.js)
+26. [Reciprocal cycles](math/project-euler/26.reciprocal-cycles.js)
+27. [Quadratic primes](math/project-euler/27.quadratic-primes.js)
+28. [Number spiral diagonals](math/project-euler/28.number-spiral-diagonals.js)
+29. [Distinct powers](math/project-euler/29.distinct-powers.js)
+30. [Digit fifth powers](math/project-euler/30.digit-fifth-powers.js)
+31. [Coin sums](math/project-euler/31.coin-sums.js)
+32. [Pandigital products](math/project-euler/32.pandigital-products.js)
+33. [Digit cancelling fractions](math/project-euler/33.digit-cancelling-fractions.js)
+34. [Digit factorials](math/project-euler/34.digit-factorials.js)
+35. [Circular primes](math/project-euler/35.circular-primes.js)
+36. [Double base palindromes](math/project-euler/36.double-base-palindromes.js)
+37. [Truncatable primes](math/project-euler/37.truncatable-primes.js)
+38. [Pandigital multiples](math/project-euler/38.pandigital-multiples.js)
+39. [Integer right triangles](math/project-euler/39.integer-right-triangles.js)
+40. [Champernowne's constant](math/project-euler/40.champernownes-constant.js)
+41. [Pandigital prime](math/project-euler/41.pandigital-prime.js)
+42. [Coded triangle numbers](math/project-euler/42.coded-triangle-numbers/index.js)
+43. [Substring divisibility](math/project-euler/43.substring-divisibility.js)
+44. [Pentagon numbers](math/project-euler/44.pentagon-numbers.js)
+45. [Triangular, pentagonal and hexagonal](math/project-euler/45.triangular-pentagonal-and-hexagonal.js)
+46. [Goldbach's other conjecture](math/project-euler/46.goldbachs-other-conjecture.js)
+47. [Distinct prime factors](math/project-euler/47.distinct-prime-factors.js)
+48. [Self powers](math/project-euler/48.self-powers.js)
+49. [Prime permutations](math/project-euler/49.prime-permutations.js)
+50. [Consecutive prime sum](math/project-euler/50.consecutive-prime-sum.js)
 
 ## Arrays and strings
 
@@ -175,61 +230,6 @@ To run a file, use Node.js, for example `node searching-and-sorting/merge-sort.j
 - [Route between nodes](trees-and-graphs/route-between-nodes.js)
 - [Successor](trees-and-graphs/successor.js)
 - [Validate BST](trees-and-graphs/validate-bst.js)
-
-## Project Euler
-
-Solutions to [Project Euler](https://projecteuler.net/) problems 1–50, written in March 2020.
-
-1. [Multiples of 3 or 5](math/project-euler/1.multiples-of-3-or-5.js)
-2. [Even Fibonacci numbers](math/project-euler/2.even-fibonacci-numbers.js)
-3. [Largest prime factor](math/project-euler/3.largest-prime-factor.js)
-4. [Largest palindrome product](math/project-euler/4.largest-palindrome-product.js)
-5. [Smallest multiple](math/project-euler/5.smallest-multiple.js)
-6. [Sum square difference](math/project-euler/6.sum-square-difference.js)
-7. [10001st prime](math/project-euler/7.10001st-prime.js)
-8. [Largest product in a series](math/project-euler/8.largest-product-in-a-series.js)
-9. [Special Pythagorean triplet](math/project-euler/9.special-pythagorean-triplet.js)
-10. [Summation of primes](math/project-euler/10.summation-of-primes.js)
-11. [Largest product in a grid](math/project-euler/11.largest-product-in-a-grid.js)
-12. [Highly divisible triangular number](math/project-euler/12.highly-divisible-triangular-number.js)
-13. [Large sum](math/project-euler/13.large-sum.js)
-14. [Longest Collatz sequence](math/project-euler/14.longest-collatz-sequence.js)
-15. [Lattice paths](math/project-euler/15.lattice-paths.js)
-16. [Power digit sum](math/project-euler/16.power-digit-sum.js)
-17. [Number letter counts](math/project-euler/17.number-letter-counts.js)
-18. [Maximum path sum 1](math/project-euler/18.maximum-path-sum-1.js)
-19. [Counting Sundays](math/project-euler/19.counting-sundays.js)
-20. [Factorial digit sum](math/project-euler/20.factorial-digit-sum.js)
-21. [Amicable numbers](math/project-euler/21.amicable-numbers.js)
-22. [Names scores](math/project-euler/22.names-scores/index.js)
-23. [Non-abundant sums](math/project-euler/23.non-abundant-sums.js)
-24. [Lexicographic permutations](math/project-euler/24.lexicographic-permutations.js)
-25. [1000 digit Fibonacci number](math/project-euler/25.1000-digit-fibonacci-number.js)
-26. [Reciprocal cycles](math/project-euler/26.reciprocal-cycles.js)
-27. [Quadratic primes](math/project-euler/27.quadratic-primes.js)
-28. [Number spiral diagonals](math/project-euler/28.number-spiral-diagonals.js)
-29. [Distinct powers](math/project-euler/29.distinct-powers.js)
-30. [Digit fifth powers](math/project-euler/30.digit-fifth-powers.js)
-31. [Coin sums](math/project-euler/31.coin-sums.js)
-32. [Pandigital products](math/project-euler/32.pandigital-products.js)
-33. [Digit cancelling fractions](math/project-euler/33.digit-cancelling-fractions.js)
-34. [Digit factorials](math/project-euler/34.digit-factorials.js)
-35. [Circular primes](math/project-euler/35.circular-primes.js)
-36. [Double base palindromes](math/project-euler/36.double-base-palindromes.js)
-37. [Truncatable primes](math/project-euler/37.truncatable-primes.js)
-38. [Pandigital multiples](math/project-euler/38.pandigital-multiples.js)
-39. [Integer right triangles](math/project-euler/39.integer-right-triangles.js)
-40. [Champernowne's constant](math/project-euler/40.champernownes-constant.js)
-41. [Pandigital prime](math/project-euler/41.pandigital-prime.js)
-42. [Coded triangle numbers](math/project-euler/42.coded-triangle-numbers/index.js)
-43. [Substring divisibility](math/project-euler/43.substring-divisibility.js)
-44. [Pentagon numbers](math/project-euler/44.pentagon-numbers.js)
-45. [Triangular, pentagonal and hexagonal](math/project-euler/45.triangular-pentagonal-and-hexagonal.js)
-46. [Goldbach's other conjecture](math/project-euler/46.goldbachs-other-conjecture.js)
-47. [Distinct prime factors](math/project-euler/47.distinct-prime-factors.js)
-48. [Self powers](math/project-euler/48.self-powers.js)
-49. [Prime permutations](math/project-euler/49.prime-permutations.js)
-50. [Consecutive prime sum](math/project-euler/50.consecutive-prime-sum.js)
 
 ## Coderbyte
 
